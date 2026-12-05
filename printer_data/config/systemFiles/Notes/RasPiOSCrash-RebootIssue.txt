@@ -1,0 +1,18 @@
+
+sudo nano /boot/firmware/config.txt
+
+remove if present:
+
+dtoverlay=dwc2
+
+
+
+
+
+sudo nano /etc/NetworkManager/conf.d/default-wifi-powersave-on.conf
+
+ADD:
+[connection]
+wifi.powersave = 2
+
+save & exit
